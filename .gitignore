@@ -1,0 +1,26 @@
+# Release ISO images and split archives (published via GitHub Releases / external mirror)
+*.iso
+*.iso.part*
+*.iso.sha256
+*.iso.sha512
+*.7z*
+*.zip
+*.tar.*
+
+# Keys and secrets (never commit signing keys)
+*.key
+*.pem
+*.gpg
+*.asc
+*.secret
+*.env
+.env.*
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/

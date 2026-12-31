@@ -1,0 +1,22 @@
+NEXEVIO OS — Release & Brand Licensing Notice
+===============================================
+
+Copyright (c) 2026 NEXEVIO. All rights reserved for NEXEVIO branding and marks.
+
+1. NEXEVIO Brand Assets
+   The NEXEVIO OS name, official monogram, wordmark, lockups, and visual brand
+   assets under assets/brand/ are owned exclusively by NEXEVIO. Open-source
+   licenses governing third-party software included in the OS do not grant
+   trademark rights to the NEXEVIO name or logo.
+
+2. Upstream Open-Source Components
+   Operating system images distributed via Releases include Ubuntu 26.04 LTS
+   packages, the Linux kernel, KDE Plasma 6, Qt 6, KDE Frameworks, Calamares,
+   Plymouth, GRUB, and third-party applications. Each component remains licensed
+   under its respective upstream open-source license (GPL, LGPL, MIT, BSD, MPL,
+   Apache-2.0, etc.). Full copyright and license notices are included inside
+   installed systems under /usr/share/doc/*/copyright.
+
+3. Screenshots & Documentation
+   Documentation and screenshots in this repository are provided for
+   informational and promotional reference for NEXEVIO OS releases.
