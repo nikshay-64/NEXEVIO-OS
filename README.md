@@ -182,28 +182,15 @@ Switch instantaneously between **Obsidian Dark** and **Pearl Light** across the 
 
 ## Download & Verify NEXEVIO OS 1.1.1
 
-Release downloads are published under [**Releases → v1.1.1**](../../releases/tag/v1.1.1).
+Release notes and checksum files are published under [**Releases → v1.1.1**](../../releases/tag/v1.1.1).
 
-Because GitHub Releases limits single uploaded files to 2 GiB, `NEXEVIO_OS_1.1.1.iso` (`2,379,964,416` bytes / ~2.22 GiB) is provided as two verified binary parts:
-- `NEXEVIO_OS_1.1.1.iso.part00`
-- `NEXEVIO_OS_1.1.1.iso.part01`
-
-### Reassemble the ISO
-
-**Windows (Command Prompt):**
-```cmd
-copy /b NEXEVIO_OS_1.1.1.iso.part00+NEXEVIO_OS_1.1.1.iso.part01 NEXEVIO_OS_1.1.1.iso
-```
-
-**Linux / macOS:**
-```bash
-cat NEXEVIO_OS_1.1.1.iso.part00 NEXEVIO_OS_1.1.1.iso.part01 > NEXEVIO_OS_1.1.1.iso
-```
+- **Direct ISO Download (Google Drive):** [**Download `NEXEVIO_OS_1.1.1.iso` (`2.22 GiB`)**](https://drive.google.com/file/d/1kxPCZVcBXOXl3psaNhKTSeyuNvHIkvIZ/view?usp=sharing)
+- *(Note: Because the file is over 100 MB, Google Drive will display a "can't scan for viruses — Download anyway" prompt before starting the download.)*
 
 ### Verify Integrity
 
 Expected checksums for `NEXEVIO_OS_1.1.1.iso`:
-- **Size:** `2,379,964,416` bytes
+- **Size:** `2,379,964,416` bytes (`2.22 GiB`)
 - **SHA-256:** `c3cfb3517a676a293d47014931cdd1055df81036172f17a795d822bbf163d5ed`
 - **SHA-512:** `5eec63cc41c7dd04b70f1a06fd64417b2d250fd4d70bfbfa75242087cd2d7c44e0aba66569a7c2c7f11f9b1c67eca060b4e26c0896baf6ce96fbd5651dd2e0d3`
 
